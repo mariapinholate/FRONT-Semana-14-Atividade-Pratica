@@ -82,7 +82,7 @@ const data = {
       conteudo: "PS5 com AMD Ryzen Zen 2, GPU RDNA 2 com ray tracing em tempo real e SSD de 825GB. Controle DualSense com feedback háptico e gatilhos adaptáveis.",
       marca: "Sony",
       garantia: "1 ano",
-      emEstoque: false
+      emEstoque: true
     },
     {
       id: 8,
