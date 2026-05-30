@@ -1,0 +1,19 @@
+.graficos-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px;
+}
+
+.grafico-card {
+  background: rgb(220, 211, 220);
+  border-radius: 10px;
+  padding: 20px;
+  flex: 1;
+  min-width: 300px;
+}
+
+.grafico-card h2 {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
